@@ -1,0 +1,7 @@
+venv/
+memotion_dataset_7k/
+*.pth
+*.joblib
+*.png
+__pycache__/
+.DS_Store
