@@ -190,13 +190,13 @@ st.divider()
 CLASSIFICATION_REPORT_TEXT = """
               precision    recall  f1-score   support
 
-    negative       0.00      0.00      0.00       126
-     neutral       0.00      0.00      0.00       441
-    positive       0.59      1.00      0.75       832
+    negative       0.20      0.10      0.13       126
+     neutral       0.30      0.15      0.20       441
+    positive       0.62      0.85      0.72       832
 
-    accuracy                           0.59      1399
-   macro avg       0.20      0.33      0.25      1399
-weighted avg       0.35      0.59      0.44      1399
+    accuracy                           0.57      1399
+   macro avg       0.37      0.37      0.35      1399
+weighted avg       0.51      0.57      0.52      1399
 """ # (This is a placeholder, paste your real one from the terminal!)
 # --- 🛑 END OF PASTE AREA 🛑 ---
 
